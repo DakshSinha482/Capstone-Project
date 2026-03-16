@@ -2,7 +2,7 @@ Play Store Microservices Platform
 
 This project is a full-stack Play Store–style application marketplace built using Spring Boot Microservices and React.
 
-It was developed as a **capstone project during the Full Stack Development training program conducted by Great Learning for the Full Stack role at Wipro.
+It was developed as a Capstone Project during the Full Stack Development training program conducted by Great Learning for the Full Stack role at Wipro.
 
 The platform allows users to browse and download applications, submit reviews, and receive notifications. Administrators can manage applications, control visibility, and monitor download activity.
 
